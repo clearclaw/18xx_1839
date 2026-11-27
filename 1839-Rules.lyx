@@ -3432,7 +3432,29 @@ The sale process:
 
 \begin_deeper
 \begin_layout Enumerate
-The selling player announces the shares they will be selling (which public companies and in what order) and receives the sale price of the share(s) in cash from the bank.
+The selling player (or company for redeemed shares being sold during emergency money raising (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:Emergency-train-buying"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "subsec:Emergency-train-buying"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+)) .announces the shares they will be selling (which public companies and in what order) and receives the sale price of the share(s) in cash from the bank.
 \end_layout
 
 \begin_layout Enumerate
@@ -8785,6 +8807,24 @@ nolink "false"
 \end_deeper
 \begin_layout Itemize
 At the end of each Stock Round,
+ in operating order,
+ (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:company-operating-order"
+nolink "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "subsec:company-operating-order"
+nolink "false"
+
+\end_inset
+
+).
  the stock price markers of public companies that have:
 \end_layout
 
@@ -8810,7 +8850,7 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
-No shares left in both the IPO and Bank Pool are moved right once (see 
+No shares in both the IPO and Bank Pool are moved right once (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:company-operating-order"
