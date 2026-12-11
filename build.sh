@@ -29,9 +29,11 @@ do
   xxpaper make assets ${GAMENAME}-Papers -p ${paper} -c build/${GAMENAME}-Papers-${paper}-outline.pdf
   # pdfunite masthead-${paper}.pdf box-sides-${paper}.pdf build/${GAMENAME}-BoxCovers-${paper}.pdf
 done
-for suffix in Map-A4 Map-B2 Map-legal Map-letter Map-tabloid Market-A4 Market-legal Market-letter Market-tabloid \
+for suffix in BoxCover-letter BoxCover-A4 \
+              Map-A4 Map-B2 Map-legal Map-letter Map-tabloid \
+              Market-A4 Market-legal Market-letter Market-tabloid \
               TrackTiles-letter-diecut TrackTiles-letter-outline Map Market \
-	      AuctionSheet-A4 AuctionSheet-letter
+              AuctionSheet-A4 AuctionSheet-letter
 do
   cp ${GAMENAME}-${suffix}.pdf build
 done  

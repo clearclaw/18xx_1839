@@ -11,14 +11,9 @@ Two versions of the NS Government token art is provided, one colourful
 and one plain, as I like the yellow, blue and red tokens, but some
 find them visually challenging.  Additionally, 6 copies of the small
 tracking charter for the Koninklijke Fabriek van Stoom en andere
-Werktuigen, andd 3 copies of the player number cards are provided as
+Werktuigen, and 3 copies of the player number cards are provided as
 they fill the page and ease manufacture.
 
 If you make changes to this game under its Creative Commons license,
 to components, art-files, the rules or anything else, please also
 change the name of your new game to something other than "1839".
-
-Note that under this license a commercial service cannot be used for
-printing or making the game or any part of it.  License is given
-solely for private reproduction of the game without the use of third
-party services.

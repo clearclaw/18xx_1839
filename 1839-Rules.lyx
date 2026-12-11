@@ -589,16 +589,24 @@ SR
 
 \end_deeper
 \begin_layout Itemize
-(
-\emph on
-2-player games only
-\emph default
-) Discard the following from the game:
+Discard the following from the game:
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-#3 and #4 player number cards of both colours.
+
+\emph on
+(2-player games)
+\emph default
+ #3 and #4 player number cards of both colours.
+\end_layout
+
+\begin_layout Itemize
+
+\emph on
+(3-player games)
+\emph default
+ #4 player number cards of both colours.
 \end_layout
 
 \begin_layout Itemize
@@ -608,18 +616,29 @@ Private Companies:
 
 \begin_deeper
 \begin_layout Itemize
-Blue:
+
+\emph on
+(2-player games)
+\emph default
+ Blue:
  
 \noun on
 Koninklijke Fabriek van Stoom en andere Werktuigen
 \noun default
- & 
-\noun on
-Crédit Mobilier
+ 
 \end_layout
 
 \begin_layout Itemize
-Red:
+
+\emph on
+(2-player & 3-player games)
+\emph default
+ Blue:
+
+\noun on
+ Crédit Mobilier
+\noun default
+ and Red:
  
 \noun on
 Rotterdamsche Handelsvereeniging
@@ -627,7 +646,11 @@ Rotterdamsche Handelsvereeniging
 
 \end_deeper
 \begin_layout Itemize
-One blue and one gray train.
+
+\emph on
+(2-player & 3-player games)
+\emph default
+ One blue and one gray train.
 \end_layout
 
 \begin_layout Description
@@ -635,49 +658,6 @@ One blue and one gray train.
 \emph on
 Recommendation:
  The players in a 2-player game should already be familiar and comfortable with 1839.
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-(
-\emph on
-3-player games
-\emph default
- 
-\emph on
-only
-\emph default
-) Discard the following from the game:
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-#4 player number cards of both colours.
-\end_layout
-
-\begin_layout Itemize
-Private Companies:
- 
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Blue:
- 
-\noun on
-Crédit Mobilier
-\end_layout
-
-\begin_layout Itemize
-Red:
- 
-\noun on
-Rotterdamsche Handelsvereeniging
-\end_layout
-
-\end_deeper
-\begin_layout Itemize
-One gray train.
 \end_layout
 
 \end_deeper
@@ -699,13 +679,13 @@ Recommendation
  
 \emph on
 Place the trains in a line of stacks in phase order,
- each stack one type of train and splayed vertically so that the ranks,
+ each stack one type of train and splayed so that the ranks,
  their prices and the number of trains in each rank are easily visible to all players.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-Take a dark brown R4 train from the supply and place it with the 
+Place a dark brown R4 train from the supply with the 
 \noun on
 Diepenbrock en Reigers te Ulft 
 \noun default
@@ -828,6 +808,7 @@ Recommendation
 \emph on
 In games with players new to 1839,
  do not assign the AMS,
+ HIJSM,
  NBDS or ZHESM to the 
 \emph default
 \noun on
@@ -990,9 +971,15 @@ Recommendation
 :
  
 \emph on
+Place the auction sheet where it can be easily seen and reached by all players.
+ Put a small transparent market on the largest value for each row,
+ skipping the rows of any private companies discarded for player count.
+\begin_inset Newline newline
+\end_inset
+
 To ease the auction process,
  place a station marker of each company on the matching row(s) of the auction sheet,
- returning the station markers to supply as those private companies are bought.
+ returning those station markers to supply or using them as stock price markers as those private companies are bought.
 \end_layout
 
 \end_deeper
@@ -1014,13 +1001,14 @@ Keep the components for unparred companies in the supply (in the gamebox,
  or nearby and readily available),
  only taking the shares and tokens out as a company is parred,
  and returning them to the supply if nationalised and available to be floated again.
- Such companies in the supply are considered to be in the IPO and the reduced clutter can ue helpful.
+ Such companies in the supply are considered to also be in the IPO and the reduced table-clutter can be helpful.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
 Separate the player number cards by colour,
- set one colour aside and randomly assign the remaining player number cards,
+ set one colour aside,
+ and randomly assign the remaining player number cards;
  one card per player.
 \end_layout
 
@@ -1645,7 +1633,11 @@ Blue
 \begin_inset Text
 
 \begin_layout Plain Layout
-4
+3 (2 & 3-player)
+\begin_inset Newline newline
+\end_inset
+
+4 (4-player)
 \end_layout
 
 \end_inset
@@ -2025,7 +2017,7 @@ PR2+
 \begin_inset Text
 
 \begin_layout Plain Layout
-4
+3
 \end_layout
 
 \end_inset
@@ -2217,11 +2209,11 @@ Gray
 \begin_inset Text
 
 \begin_layout Plain Layout
-3 (2 & 3-player)
+4 (2 & 3-player)
 \begin_inset Newline newline
 \end_inset
 
-4 (4-player)
+5 (4-player)
 \end_layout
 
 \end_inset
@@ -2960,7 +2952,7 @@ or:
 \end_layout
 
 \begin_layout Itemize
-Discount one of the remaining Private Companies by ƒ20.
+Discount one of the remaining Private Companies by ƒ20 (minimum ƒ0).
 \end_layout
 
 \begin_deeper
@@ -2992,7 +2984,8 @@ Recommendation:
 \emph on
 The private auction sheet can be used to track this process,
  using station markers in the spaces provided to associate the respective public companies,
- and moving the small transparent markers to record the current price as those privates are discounted.
+ and moving the small transparent markers to record the current prices as those privates are discounted.
+ 
 \end_layout
 
 \end_deeper
@@ -3074,11 +3067,11 @@ name "subsec:Stock-Round-overview"
 \end_layout
 
 \begin_layout Itemize
-Stock Rounds start with the player with the #1 player number card and proceeds in rotating player number card order with the #1 player number card following the largest player number card.
+Stock Rounds start with the player with the #1 player number card and proceed in rotating player number card order with the #1 player number card following the largest player number card.
 \end_layout
 
 \begin_layout Itemize
-On their turn a player may pass or do any or all of the following in the following order:
+On their turn a player may pass or do any or all of the following in order:
 \end_layout
 
 \begin_deeper
@@ -3358,10 +3351,8 @@ nolink "false"
 ).
 \end_layout
 
-\begin_deeper
-\begin_layout Description
-Exception:
- Director's certificates can be sold if the player is conceding or bankrupting (see 
+\begin_layout Itemize
+If the director's certificate of that public company is owned by a player (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Player-Bankruptcy"
@@ -3386,14 +3377,14 @@ nolink "false"
 ).
 \end_layout
 
-\end_deeper
 \begin_layout Itemize
 In Stock Rounds other than the first Stock Round following the private auction.
 \end_layout
 
 \end_deeper
 \begin_layout Itemize
-The sale price for sold shares for public companies that have completed an Operating Round since they floated is the current stock price per share.
+The sale price for sold shares for public companies that have operated in an Operating Round,
+ is the current stock price per share.
  Otherwise the sale price is the stock price next to the left from the current stock price on that Stock Market,
  or if already at the left end of that market,
  the current stock price.
@@ -3454,7 +3445,7 @@ nolink "false"
 
 \end_inset
 
-)) .announces the shares they will be selling (which public companies and in what order) and receives the sale price of the share(s) in cash from the bank.
+)) announces the shares they will be selling (which public companies and in what order) and receives the sale price of the share(s) in cash from the bank.
 \end_layout
 
 \begin_layout Enumerate
@@ -3925,7 +3916,12 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
-Players cannot buy the director's certificate of a public company from the IPO if they have nationalised a public company in the immediately preceding set of Operating Rounds (see 
+Players cannot buy the director's certificate of a public company from the IPO:
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+If they have nationalised a public company in the immediately preceding set of Operating Rounds (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Operating-round-General"
@@ -3972,6 +3968,35 @@ nolink "false"
 ).
 \end_layout
 
+\begin_layout Itemize
+In purple phase (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "sec:Game-Phases"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "sec:Game-Phases"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+).
+\end_layout
+
+\end_deeper
 \end_deeper
 \begin_layout Itemize
 The director's certificate of a public company can be bought from the IPO by:
@@ -4602,6 +4627,12 @@ nolink "false"
 \end_inset
 
 ).
+ 
+\end_layout
+
+\begin_layout Description
+Note:
+ Director control of that Local Public Company cannot be transferred while paying for the home stations.
 \end_layout
 
 \end_deeper
@@ -4816,7 +4847,7 @@ The stock price markers of public companies in the same space of the Stock Marke
 \end_layout
 
 \begin_layout Itemize
-Public companies that have operated in the current Operating Round cannot not operate again in that Operating Round.
+Public Companies that have operated in the current Operating Round cannot not operate again in that Operating Round.
 \end_layout
 
 \end_deeper
@@ -4889,7 +4920,7 @@ name "subsec:Operating-round-actions"
 \end_layout
 
 \begin_layout Itemize
-Public companies perform the following steps in order:
+Public Companies perform the following steps in order:
 \end_layout
 
 \begin_deeper
@@ -5028,77 +5059,19 @@ nolink "false"
 
 \end_deeper
 \begin_layout Enumerate
-The public company must buy the next available train from the bank:
+(
+\emph on
+Prior to gray phase
+\emph default
+) The public company must buy the next available train from the bank:
  
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-
-\emph on
-(Prior to gray phase)
-\emph default
- Local Public Companies buy the train for free.
+Local Public Companies buy the train for free.
 \end_layout
 
-\begin_layout Itemize
-
-\emph on
-(Gray and purple phases)
-\emph default
- Local Public Companies must pay the cost of the train to the bank (see 
-\begin_inset CommandInset ref
-LatexCommand formatted
-reference "tab:Game-Phases"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
- 
-\begin_inset CommandInset ref
-LatexCommand nameref
-reference "tab:Game-Phases"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-).
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-Emergency money raising rules can apply (see 
-\begin_inset CommandInset ref
-LatexCommand formatted
-reference "subsec:Emergency-train-buying"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
- 
-\begin_inset CommandInset ref
-LatexCommand nameref
-reference "subsec:Emergency-train-buying"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-).
-\end_layout
-
-\end_deeper
 \begin_layout Itemize
 Major Public Companies must pay the cost of the train to the bank (see 
 \begin_inset CommandInset ref
@@ -5320,7 +5293,8 @@ nolink "false"
 \end_layout
 
 \begin_layout Enumerate
-If the public company bought the first train of a new rank that rusts other trains:
+Starting in dark green phase,
+ if the public company bought the first train of a rank from the supply:
 \end_layout
 
 \begin_deeper
@@ -5502,7 +5476,7 @@ nolink "false"
 \emph on
 Light green and later phases only
 \emph default
-) Public companies may buy green Private Companies from players at any time during the company's operation for any value between and including ƒ1 and the face value of the Private Company (see 
+) Public Companies may buy green Private Companies from players at any time during the company's operation for any value between and including ƒ1 and the face value of the Private Company (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Private-Companies"
@@ -6105,6 +6079,14 @@ Note:
  A station marker swap cannot result in all the active company's station markers on the map being in the same hexagon.
 \end_layout
 
+\begin_layout Description
+Recommendation:
+ 
+\emph on
+Turn the two swapped station markers face down,
+ turning them face-up at the end of the current company's operations.
+\end_layout
+
 \end_deeper
 \begin_layout Enumerate
 Pay a fee of ƒ80 to the bank from the company's treasury.
@@ -6640,7 +6622,7 @@ name "subsec:Emergency-train-buying"
 \end_layout
 
 \begin_layout Itemize
-Public companies can be required to pay for home stations 
+Public Companies can be required to pay for home stations 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
@@ -6751,11 +6733,7 @@ name "subsec:Emergency-train-buying-process"
 \end_layout
 
 \begin_layout Enumerate
-
-\emph on
-(Public company only)
-\emph default
- If the public company does not have enough money in its treasury,
+If the public company does not have enough money in its treasury,
  then the company director may,
  but is not required to,
  sell shares from its treasury to raise the money.
@@ -6779,11 +6757,7 @@ nolink "false"
 \end_layout
 
 \begin_layout Enumerate
-
-\emph on
-(Public company only)
-\emph default
- If that is still not enough,
+If that is still not enough,
  then the additional funds must be contributed by the director of the company.
 \end_layout
 
@@ -6887,7 +6861,7 @@ The player can choose the order in which shares of different companies are sold.
 \end_deeper
 \begin_layout Itemize
 If insufficient money has been raised after all shares that can be legally sold have been sold,
- and all monies contributed (this may force the director to have sold shares from the treasury),
+ and all monies contributed (this can force the director to have sold shares from the treasury),
  then the player is bankrupt (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
@@ -7023,7 +6997,7 @@ nolink "false"
 
 \end_deeper
 \begin_layout Itemize
-Any floated public companies directed by that player are nationalised (see 
+Any public companies directed by that player are nationalised (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Company-directors"
@@ -7070,94 +7044,6 @@ nolink "false"
 ).
 \end_layout
 
-\begin_layout Itemize
-Any shares of unfloated public companies owned by that player are sold to the Bank Pool (see 
-\begin_inset CommandInset ref
-LatexCommand formatted
-reference "subsec:Selling-shares"
-nolink "false"
-
-\end_inset
-
- 
-\begin_inset CommandInset ref
-LatexCommand nameref
-reference "subsec:Selling-shares"
-nolink "false"
-
-\end_inset
-
-).
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-If the player owned the director's certificate and no other player also owns at least two shares of the unfloated public company,
- exchange the director's certificate for two shares of the public company from the IPO before selling them to the Bank Pool (see & 
-\begin_inset CommandInset ref
-LatexCommand formatted
-reference "subsec:Selling-shares"
-nolink "false"
-
-\end_inset
-
- 
-\begin_inset CommandInset ref
-LatexCommand nameref
-reference "subsec:Selling-shares"
-nolink "false"
-
-\end_inset
-
-).
- 
-\end_layout
-
-\begin_deeper
-\begin_layout Itemize
-The company remains parred and shares may be bought from the IPO and bought from or sold to the Bank Pool in the normal manner (see 
-\begin_inset CommandInset ref
-LatexCommand formatted
-reference "subsec:Buying-shares"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
- 
-\begin_inset CommandInset ref
-LatexCommand nameref
-reference "subsec:Buying-shares"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
- & 
-\begin_inset CommandInset ref
-LatexCommand formatted
-reference "subsec:Selling-shares"
-nolink "false"
-
-\end_inset
-
- 
-\begin_inset CommandInset ref
-LatexCommand nameref
-reference "subsec:Selling-shares"
-nolink "false"
-
-\end_inset
-
-).
-\end_layout
-
-\end_deeper
-\end_deeper
 \begin_layout Itemize
 Any remaining shares held by that player are sold to the Bank Pool in the normal manner (see 
 \begin_inset CommandInset ref
@@ -7337,7 +7223,7 @@ If all trains of a rank are removed in this way,
 \begin_layout Description
 Exception:
  If a purple train is to be discarded,
- a gray train is discarded (if possible) instead.
+ a gray train is discarded instead.
 \end_layout
 
 \end_deeper
@@ -7702,7 +7588,7 @@ Players may discuss and negotiate binding agreements on:
 
 \begin_deeper
 \begin_layout Itemize
-Public companies buying Private Companies owned by a different player (see 
+Public Companies buying Private Companies owned by a different player (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Operating-round-General"
@@ -8306,7 +8192,8 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
-The Bremen (C20 & D21) and Ruhrgebied (J17 & K18) off-boards are each a single location comprised of two hexagons.
+The Bremen (C20 & D21),
+ Ruhrgebied (J17 & K18) and Zuiderzee (D11 & E12) off-boards are each a single location comprised of two hexagons.
 \end_layout
 
 \begin_layout Itemize
@@ -8360,7 +8247,7 @@ status open
 \begin_inset Graphics
 	filename 1839-Market.png
 	lyxscale 50
-	height 7.5in
+	width 3.25in
 	rotateAngle 90
 
 \end_inset
@@ -8404,7 +8291,7 @@ name "subsec:Stock-Market-Overview"
 \end_layout
 
 \begin_layout Itemize
-Public companies have a stock price that is tracked on the Stock Market with a stock price marker.
+Public Companies have a stock price that is tracked on the Stock Market with a stock price marker.
 \end_layout
 
 \begin_layout Itemize
@@ -8422,7 +8309,7 @@ A Major Stock Market with values from ƒ40 to ƒ300.
 
 \end_deeper
 \begin_layout Itemize
-Public companies with stock prices on the Local Stock Market are Local Public Companies (see 
+Public Companies with stock prices on the Local Stock Market are Local Public Companies (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Public-Company-Overview"
@@ -8448,7 +8335,7 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
-Public companies with stock prices on the Major Stock Market are Major Public Companies (see 
+Public Companies with stock prices on the Major Stock Market are Major Public Companies (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Public-Company-Overview"
@@ -8644,12 +8531,11 @@ nolink "false"
 \end_deeper
 \end_deeper
 \begin_layout Itemize
-Both markets have large areas of pale-background spaces with no special rules.
+Both markets have large areas of pale-background spaces and no special rules.
 \end_layout
 
 \begin_layout Itemize
-The ƒ300 price on the Major Stock Market has a red background.
- The game ends if a stock price marker reaches ƒ300 (see 
+The ƒ300 price on the Major Stock Market has a red background and the game ends if a stock price marker reaches ƒ300 (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Game-end-criteria"
@@ -8669,7 +8555,7 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
-Public company stock prices and their markers move in well-defined ways (see 
+Public Company stock prices and their markers move in well-defined ways (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Stock-price-movement"
@@ -8872,7 +8758,7 @@ nolink "false"
 \end_deeper
 \begin_layout Itemize
 When a public company operates and pays or withholds a dividend,
- if the total dividend paid is:
+ if ten times the dividend paid per share is:
 \end_layout
 
 \begin_deeper
@@ -9134,7 +9020,7 @@ Private Companies are represented by a single Private Company certificate,
 \end_layout
 
 \begin_layout Itemize
-Public companies have shares that players may buy and sell at a share price that's tracked on one of the Stock Markets (see 
+Public Companies have shares that players may buy and sell at a share price that's tracked on one of the Stock Markets (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Stock-Market"
@@ -9415,7 +9301,7 @@ nolink "false"
 \emph on
 Light green phase or later
 \emph default
-) Public companies may buy green Private Companies from players (see 
+) Public Companies may buy green Private Companies from players (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Operating-round-actions"
@@ -9645,7 +9531,7 @@ Closes:
 
 \begin_layout Description
 Power:
- At a total cost of ƒ80,
+ At a total cost of ƒ80 (plus ƒ20 if a second tile lay),
  the owning public company may place or upgrade a track tile at Arnhem (I16) or Venlo (K16) as a yellow track lay or upgrade respectively and/or may place a station marker in an empty and unreserved city location,
  or in replacement of a government station marker,
  on that hexagon instead of their normal station placement.
@@ -9989,7 +9875,7 @@ nolink "false"
 ).
  The public company's director must agree.
  This counts as the company's station placement or swap for that Operating Round.
- The new location must be able to trace a line of track a legal station marker placement location for the company (ignoring cost and whether the company has an available unplaced station marker) before the move.
+ The new location must be a legal station marker placement location for the company (ignoring cost and whether the company has an available unplaced station marker) before the move.
  A government station marker is placed at the prior station marker location (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
@@ -10192,7 +10078,7 @@ nolink "false"
 
 \end_inset
 
-
+ 
 \begin_inset CommandInset ref
 LatexCommand nameref
 reference "sec:Player-Bankruptcy"
@@ -10341,8 +10227,8 @@ Revenue:
  ƒ20 more than it paid in the previous Operating Round,
  starting at ƒ0 in the first Operating Round of the game.
  If the owner is not the director of a public company when private revenues are to be paid,
- and the current revenue is ƒ40 or more,
- then the revenue is reset to ƒ40.
+ and the revenue is ƒ40 or more,
+ the revenue is reset to ƒ40.
 \end_layout
 
 \begin_layout Description
@@ -11758,7 +11644,7 @@ Deventer
 \noun on
 Rijssen
 \noun default
- (F18)
+ (F19)
 \end_layout
 
 \end_inset
@@ -12637,7 +12523,7 @@ A stock price marker.
 
 \end_deeper
 \begin_layout Itemize
-Public companies once parred (see 
+Public Companies once parred (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
@@ -12734,7 +12620,7 @@ nolink "false"
 
 \end_deeper
 \begin_layout Itemize
-Public companies can:
+Public Companies can:
 \end_layout
 
 \begin_deeper
@@ -12984,6 +12870,56 @@ nolink "false"
 \begin_inset CommandInset ref
 LatexCommand nameref
 reference "subsec:Pay-or-withhold"
+nolink "false"
+
+\end_inset
+
+).
+\end_layout
+
+\begin_layout Itemize
+Public Companies must own a train at the end of their operations (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:Buy-train(s)"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "subsec:Buy-train(s)"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ & 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:Emergency-train-buying"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "subsec:Emergency-train-buying"
+plural "false"
+caps "false"
+noprefix "false"
 nolink "false"
 
 \end_inset
@@ -13609,9 +13545,11 @@ name "par:Local-public-company"
 \end_layout
 
 \begin_layout Itemize
-Buy the next available train from the supply at no cost before gray phase,
- and at face cost in gray and purple phases,
- when they first operate (see 
+
+\emph on
+(Before gray phase)
+\emph default
+ Buy the next available train from the supply at no cost when they first operate (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Operating-round-actions"
@@ -13636,6 +13574,34 @@ nolink "false"
 ).
 \end_layout
 
+\begin_deeper
+\begin_layout Itemize
+Emergency money raising rules can apply (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:Emergency-train-buying"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "subsec:Emergency-train-buying"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+).
+\end_layout
+
+\end_deeper
 \begin_layout Itemize
 Pays a fee to the bank equal to double the revenue of the two home station hexagons when floated (see 
 \begin_inset CommandInset ref
@@ -13810,7 +13776,7 @@ nolink "false"
 
 \end_inset
 
-) and can be floated again as new companies in subsequent Stock Rounds (see 
+) and can be floated again as new companies in later Stock Rounds (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
@@ -13835,6 +13801,38 @@ nolink "false"
 ).
 \end_layout
 
+\begin_layout Itemize
+Must own a train at the end of their operations.
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Emergency money raising rules can apply (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:Emergency-train-buying"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "subsec:Emergency-train-buying"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+).
+\end_layout
+
+\end_deeper
 \begin_layout Subparagraph
 Major Public Company 
 \begin_inset CommandInset label
@@ -13847,7 +13845,11 @@ name "par:Major-public-company"
 \end_layout
 
 \begin_layout Itemize
-Buy the next available train from the supply at face cost when they first operate (see 
+
+\emph on
+(Before gray phase)
+\emph default
+ Buy the next available train from the supply at face cost when they first operate (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Operating-round-actions"
@@ -13872,6 +13874,34 @@ nolink "false"
 ).
 \end_layout
 
+\begin_deeper
+\begin_layout Itemize
+Emergency money raising rules can apply (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:Emergency-train-buying"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "subsec:Emergency-train-buying"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+).
+\end_layout
+
+\end_deeper
 \begin_layout Itemize
 Track lays,
  station placements and train routes are blocked by government stations (see 
@@ -13983,6 +14013,38 @@ nolink "false"
 ).
 \end_layout
 
+\begin_layout Itemize
+Must own a train at the end of their operations.
+\end_layout
+
+\begin_deeper
+\begin_layout Itemize
+Emergency money raising rules can apply (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:Emergency-train-buying"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "subsec:Emergency-train-buying"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+).
+\end_layout
+
+\end_deeper
 \begin_layout Description
 Note:
  An additional ƒ100 is added to the 
@@ -14052,9 +14114,33 @@ nolink "false"
 
 \begin_layout Itemize
 The director's certificate can never be sold,
- only transferred to another player.
+ only transferred to another player or nationalised.
  Once a company has floated,
  there is always a player that owns the 20% director's certificate and is the director of the company until the company is nationalised or the game ends (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:Selling-shares"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "subsec:Selling-shares"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ & 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Public-company-nationalisation"
@@ -14062,6 +14148,7 @@ plural "false"
 caps "false"
 noprefix "false"
 nolink "false"
+tuple "list"
 
 \end_inset
 
@@ -14073,6 +14160,7 @@ plural "false"
 caps "false"
 noprefix "false"
 nolink "false"
+tuple "list"
 
 \end_inset
 
@@ -14101,91 +14189,41 @@ nolink "false"
 ).
 \end_layout
 
-\begin_deeper
-\begin_layout Description
-Exception:
- Directors' certificates of unfloated public companies may be sold to the Bank Pool when the owning player concedes or bankrupts (see 
-\begin_inset CommandInset ref
-LatexCommand formatted
-reference "sec:Player-Bankruptcy"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
- 
-\begin_inset CommandInset ref
-LatexCommand nameref
-reference "sec:Player-Bankruptcy"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-).
-\end_layout
-
-\end_deeper
 \begin_layout Itemize
-If a player buys shares such that they own a larger percentage of the public company than the current director (or Bank Pool,
- see 
-\begin_inset CommandInset ref
-LatexCommand formatted
-reference "sec:Player-Bankruptcy"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
- 
-\begin_inset CommandInset ref
-LatexCommand nameref
-reference "sec:Player-Bankruptcy"
-plural "false"
-caps "false"
-noprefix "false"
-nolink "false"
-
-\end_inset
-
-),
- they immediately become the new company director and exchange company certificates totaling 20% of the company for the 20% director's certificate of the company,
- taking control of the company charter and its assets.
-\end_layout
-
-\begin_layout Itemize
-In order to transfer director control of a company via share sales (see 
+To transfer director control of a company via share sales (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
+plural "false"
+caps "false"
+noprefix "false"
 nolink "false"
+tuple "list"
 
 \end_inset
 
- 
+
 \begin_inset CommandInset ref
 LatexCommand nameref
 reference "subsec:Selling-shares"
+plural "false"
+caps "false"
+noprefix "false"
 nolink "false"
+tuple "list"
 
 \end_inset
 
- ):
+):
 \end_layout
 
 \begin_deeper
 \begin_layout Itemize
-Another player must own at least 20% of the company in order for the exchange to take place.
+Another player must own at least 20% of the public company in order for the exchange to take place.
 \end_layout
 
 \begin_layout Itemize
-The director's certificate must be exchanged for certificates of the player with the most shares of the company after the sale,
+The director's certificate is exchanged for certificates of the player with the most shares of the public company after the sale,
  assigning control of the public company and its charter and assets to that player.
 \end_layout
 
@@ -14195,12 +14233,18 @@ The previous director must sell sufficient shares of the public company such tha
 
 \begin_deeper
 \begin_layout Itemize
-In the case of a tie among other players for the most shares after the sale,
- the next tied player in rotating player number card order from the current director becomes the new director.
+In the case of a tie among other players for the most shares after the sale or donation,
+ the next tied player in player number card order from the current director becomes the new director.
 \end_layout
 
 \end_deeper
 \end_deeper
+\begin_layout Itemize
+If a player buys shares such that they own a larger percentage of the public company than the current director,
+ they immediately become the new company director and exchange company certificates totaling 20% of the company for the 20% director's certificate of the company,
+ taking control of the company charter and its assets.
+\end_layout
+
 \begin_layout Subsubsection
 Public company nationalisation
 \begin_inset CommandInset label
@@ -14224,8 +14268,9 @@ name "subsec:Nationalisation-overview"
 \end_layout
 
 \begin_layout Itemize
-When a public company buys the first train of a new rank that rusts other trains,
- public companies may nationalise after the public company that bought the rusting train has completed its operations (see 
+Starting in dark green phase,
+ if the public company bought the first train of a rank from the supply,
+ public companies may nationalise after the public company that bought the train has completed its operations (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "sec:Game-Phases"
@@ -14654,7 +14699,7 @@ nolink "false"
 
 \begin_layout Itemize
 When placing a station marker during an Operating Round,
- public companies may replace government station markers (that aren't reserved for new company home stations) with their own station marker (see see 
+ public companies may replace government station markers (that aren't reserved for a different company's home station) with their own station marker (see see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Place-a-station"
@@ -15329,7 +15374,7 @@ Starting in light green phase:
 
 \begin_deeper
 \begin_layout Itemize
-Public companies may upgrade yellow track tiles and yellow map hexagons to green track tiles (see 
+Public Companies may upgrade yellow track tiles and yellow map hexagons to green track tiles (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
@@ -15355,7 +15400,7 @@ Starting in light brown phase:
 
 \begin_deeper
 \begin_layout Itemize
-Public companies may also upgrade green track tiles to brown track tiles (see 
+Public Companies may also upgrade green track tiles to brown track tiles (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
@@ -15381,7 +15426,7 @@ Starting in gray phase:
 
 \begin_deeper
 \begin_layout Itemize
-Public companies may also upgrade brown track tiles to gray track tiles (see 
+Public Companies may also upgrade brown track tiles to gray track tiles (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "tab:Game-Phases"
@@ -15420,13 +15465,13 @@ Connections of city circles to hexagon edges by lines of track must be preserved
 
 \begin_deeper
 \begin_layout Itemize
-The number of city circles on the track tile may be reduced by a track tile upgrade if all public company station markers and all company stations reservations on the track tile can be placed in city circles on the upgraded track tile.
+The number of city circles on the track tile may be reduced by a track tile upgrade if all public company station markers and all company stations reservations on the track tile can be placed in matching city circles on the upgraded track tile.
 \end_layout
 
 \begin_deeper
 \begin_layout Description
 Note:
- Government station markers may be discarded and returned to the supply if there are not enough city circles on the upgraded track tile for them.
+ Government station markers may be discarded and returned to the supply if there are not enough city circles on the upgraded track tile.
 \end_layout
 
 \end_deeper
@@ -15541,7 +15586,7 @@ name "subsec:Trains-Overview"
 \end_layout
 
 \begin_layout Itemize
-Public companies run and buy trains during Operating Rounds (see 
+Public Companies run and buy trains during Operating Rounds (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Run-train(s)"
@@ -15577,7 +15622,7 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
-Public companies run trains on 
+Public Companies run trains on 
 \begin_inset Quotes eld
 \end_inset
 
@@ -15705,7 +15750,7 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
-Public companies must own at least one train at the end of their turn in an Operating Round (see 
+Public Companies must own at least one train at the end of their turn in an Operating Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Emergency-train-buying"
@@ -15756,7 +15801,16 @@ nolink "false"
 
 \end_inset
 
-).
+),
+ each set of a colour being a 
+\begin_inset Quotes eld
+\end_inset
+
+rank
+\begin_inset Quotes erd
+\end_inset
+
+.
 \end_layout
 
 \begin_layout Itemize
@@ -17111,31 +17165,45 @@ Light yellow phase
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 The game begins in light yellow phase.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Yellow track tiles are available.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Light yellow trains are available.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Red barriers between map hexagons block station lays,
  train routes and some track builds.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Off-boards with multiple revenue values use the first (yellow) value.
 \end_layout
 
 \begin_layout Itemize
-Public companies may only pay half-dividends or withhold dividends.
+
+\series bold
+Public Companies may only pay half-dividends or withhold dividends.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 There is 1 Operating Round per set after Stock Rounds.
 \end_layout
 
@@ -17144,10 +17212,14 @@ Dark yellow phase
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Dark yellow phase starts with the purchase of the first dark yellow train.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 The 
 \noun on
 Lodewijk Pincoffs
@@ -17187,7 +17259,7 @@ Off-boards with multiple revenue values use the first (yellow) value.
 \end_layout
 
 \begin_layout Itemize
-Public companies may only pay half-dividends or withhold dividends.
+Public Companies may only pay half-dividends or withhold dividends.
 \end_layout
 
 \begin_layout Itemize
@@ -17199,14 +17271,20 @@ Light green phase
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Light green phase starts with the purchase of the first light green train.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Green Private Companies can be bought by public companies.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Green and yellow track tiles are available.
 \end_layout
 
@@ -17220,10 +17298,12 @@ Off-boards with multiple revenue values use the first (yellow) value.
 \end_layout
 
 \begin_layout Itemize
-Public companies may only pay half-dividends or withhold dividends.
+Public Companies may only pay half-dividends or withhold dividends.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 There are 2 Operating Rounds per set after Stock Rounds.
 \end_layout
 
@@ -17232,10 +17312,14 @@ Dark green phase
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Dark green phase starts with the purchase of the first dark green train.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 The 
 \noun on
 J J Beijnes
@@ -17283,16 +17367,20 @@ Off-boards with multiple revenue values use the first (yellow) value.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 All light yellow trains are discarded from the game.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Companies with a dark yellow,
  light green or dark green train can nationalise at the start of dark green phase.
 \end_layout
 
 \begin_layout Itemize
-Public companies may only pay half-dividends or withhold dividends.
+Public Companies may only pay half-dividends or withhold dividends.
 \end_layout
 
 \begin_layout Itemize
@@ -17304,6 +17392,8 @@ Blue phase
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Blue phase starts with the purchase of the first blue train.
 \end_layout
 
@@ -17312,6 +17402,8 @@ Green Private Companies can be bought by public companies.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 The 
 \noun on
 Kabinet-Rochussen
@@ -17355,16 +17447,22 @@ Off-boards with multiple revenue values use the first (yellow) value.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 All dark yellow trains are discarded from the game.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Companies with a light green,
  dark green or blue train can nationalise at the start of blue phase.
 \end_layout
 
 \begin_layout Itemize
-Public companies may only pay full or withhold dividends.
+
+\series bold
+Public Companies may only pay full-dividends or withhold dividends.
 \end_layout
 
 \begin_layout Itemize
@@ -17376,6 +17474,8 @@ Light brown phase
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Light brown phase starts with the purchase of the first light brown train.
 \end_layout
 
@@ -17440,6 +17540,8 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Brown,
  green and yellow track tiles are available.
 \end_layout
@@ -17450,20 +17552,26 @@ Red barriers between map hexagons block station lays,
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Off-boards with multiple revenue values use the second (brown) value.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 All light green trains are discarded from the game.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Companies with a dark green,
  blue or light brown train can nationalise at the start of light brown phase.
 \end_layout
 
 \begin_layout Itemize
-Public companies may only pay full-dividends or withhold dividends.
+Public Companies may only pay full-dividends or withhold dividends.
 \end_layout
 
 \begin_layout Itemize
@@ -17475,6 +17583,8 @@ Medium brown phase
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Medium brown phase starts with the purchase of the first medium brown train.
 \end_layout
 
@@ -17527,10 +17637,14 @@ Off-boards with multiple revenue values use the second (brown) value.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 All dark green trains are discarded from the game.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Companies with a blue,
  light brown or medium brown train can nationalise at the start of medium brown phase.
 \end_layout
@@ -17548,6 +17662,8 @@ Dark brown phase
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Dark brown phase starts with the purchase of the first dark brown train.
 \end_layout
 
@@ -17586,6 +17702,8 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 The 
 \noun on
 Diepenbrock en Reigers te Ulft
@@ -17616,23 +17734,51 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 The 
 \noun on
 Crédit Mobilier
 \noun default
- blue Private Company converts to ƒ800 and the 
+ blue Private Company (if in the game) converts to ƒ800 and the 
 \noun on
 Rotterdamsche Handelsvereeniging
 \noun default
- red Private Company.
+ red Private Company (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "par:Crédit-Mobilier"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "par:Crédit-Mobilier"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+).
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 The 
 \noun on
 Rotterdamsche Handelsvereeniging
 \noun default
- red Private Company charges its owning player ƒ100 at the start of each Operating Round (see 
+ red Private Company (if in the game) charges its owning player ƒ100 at the start of each subsequent Operating Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Red-private-companies"
@@ -17672,10 +17818,14 @@ Off-boards with multiple revenue values use the second (brown) value.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 All blue trains are discarded from the game.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Companies with a light,
  medium or dark brown train can nationalise at the start of dark brown phase.
 \end_layout
@@ -17693,6 +17843,8 @@ Light red phase
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Light red phase starts with the purchase of the first light red train.
 \end_layout
 
@@ -17735,7 +17887,7 @@ The
 \noun on
 Rotterdamsche Handelsvereeniging
 \noun default
- red Private Company charges its owning player ƒ100 at the start of each Operating Round (see 
+ red Private Company (if in the game) charges its owning player ƒ100 at the start of each Operating Round (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Red-private-companies"
@@ -17766,6 +17918,8 @@ Brown,
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Red barriers between map hexagons don't block track builds,
  station lays or train routes.
 \end_layout
@@ -17775,10 +17929,14 @@ Off-boards with multiple revenue values use the second (brown) value.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 All light brown trains that have operated and run a route are discarded from the game.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Any remaining light brown trains that haven't yet run a route (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
@@ -17805,6 +17963,8 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Companies with an "R"-type train that hasn't yet run a route (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
@@ -17828,7 +17988,8 @@ nolink "false"
 \end_inset
 
 );
- or a medium or dark brown or light red train can nationalise at the start of light red phase.
+ or a medium brown,
+ dark brown or light red train can nationalise at the start of light red phase.
 \end_layout
 
 \begin_layout Itemize
@@ -17836,6 +17997,8 @@ Public Companies may only pay full-dividends or withhold dividends.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 There are 3 Operating Rounds per set after Stock Rounds.
 \end_layout
 
@@ -17844,6 +18007,8 @@ Dark red phase
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Dark red phase starts with the purchase of the first dark red train.
 \end_layout
 
@@ -17926,10 +18091,14 @@ Off-boards with multiple revenue values use the second (brown) value.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 All medium brown trains that have operated and run a route are discarded from the game.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Any remaining medium brown trains that haven't yet run a route (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
@@ -17956,7 +18125,37 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
-Public companies may only pay full-dividends or withhold dividends.
+
+\series bold
+Companies with an "R"-type train that hasn't yet run a route (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:R-trains"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "subsec:R-trains"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+);
+ or a dark brown,
+ light red or dark red train can nationalise at the start of light red phase.
+\end_layout
+
+\begin_layout Itemize
+Public Companies may only pay full-dividends or withhold dividends.
 \end_layout
 
 \begin_layout Itemize
@@ -17968,10 +18167,14 @@ Gray phase
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Gray phase starts with the purchase of the first gray train.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 All remaining Private Companies close other than the 
 \noun on
 Rotterdamsche Handelsvereeniging
@@ -18032,6 +18235,8 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Gray,
  brown,
  green and yellow track tiles are available.
@@ -18043,18 +18248,32 @@ Red barriers between map hexagons don't block track builds,
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Off-boards with multiple revenue values use the third (gray) value.
 \end_layout
 
 \begin_layout Itemize
-Local Public Companies pay the cost of their first train.
+
+\series bold
+Public Companies no longer buy their first train before they operate.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
+Local Public Companies no longer get their first train for free.
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
 All dark brown trains that have operated and run a route are discarded from the game.
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Any remaining dark brown trains that haven't yet run a route (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
@@ -18081,6 +18300,8 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Companies with an "R"-type train that hasn't yet run a route (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
@@ -18104,11 +18325,13 @@ nolink "false"
 \end_inset
 
 );
- or a light red or dark red train can nationalise at the start of gray phase.
+ or a light red,
+ dark red,
+ or gray train can nationalise at the start of gray phase.
 \end_layout
 
 \begin_layout Itemize
-Public companies may only pay full-dividends or withhold dividends.
+Public Companies may only pay full-dividends or withhold dividends.
 \end_layout
 
 \begin_layout Itemize
@@ -18120,6 +18343,8 @@ Purple phase
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Purple phase starts with the purchase of the first purple train.
 \end_layout
 
@@ -18169,18 +18394,50 @@ Off-boards with multiple revenue values use the third (gray) value.
 \end_layout
 
 \begin_layout Itemize
-Local Public Companies pay the cost of their first train.
+Public Companies no longer buy their first train before they operate.
 \end_layout
 
 \begin_layout Itemize
+Local Public Companies no longer get their first train for free.
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
 All light red and dark red trains that have operated and run a route are discarded from the game.
 \end_layout
 
 \begin_layout Itemize
-Any remaining light red or dark red trains are discarded immediately after the next time they operate and run a route.
+
+\series bold
+Any remaining light red or dark red trains are discarded immediately after the next time they operate and run a route (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "subsec:R-trains"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "subsec:R-trains"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+).
 \end_layout
 
 \begin_layout Itemize
+
+\series bold
 Companies with an "R"-type train that hasn't yet run a route (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
@@ -18208,7 +18465,13 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
-Public companies may only pay full-dividends or withhold dividends.
+Public Companies may only pay full-dividends or withhold dividends.
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Players cannot buy director's certificates from the IPOPublic Companies cannot be parred.
 \end_layout
 
 \begin_layout Itemize

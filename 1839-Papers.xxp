@@ -497,8 +497,9 @@ company:
         _minor_fill: ${_/_major_fill}
         _related_fill: ${colour/x11/olivedrab3}
       charter:
-        long_name_text:
-          size: 15
+        _:
+          comment_text_text: ƒ100 extra capital when floated.
+          long_name_text_size: 15
       share:
         long_name_text:
           size: 12
@@ -535,7 +536,7 @@ marker:
           - name_stripe_box
           - short_name_text
         ELEMENTS: ${TEMPLATE_stripey_cross/.}
-        index: "$[index_of (25)]"
+        index: "$[index_of (30)]"
     NS2:
       token:
         _:
@@ -548,7 +549,7 @@ marker:
           short_name_text_y: 15
         ELEMENTS: ${TEMPLATE_solid/.}
         EMBED_ELEMENTS: ${TEMPLATE_solid_embed/.}
-        index: $[index_of (25)]
+        index: $[index_of (30)]
     round:
       token:
         _:
@@ -681,7 +682,7 @@ private:
             (3-player & 4-player games only)
             Pays ƒ20 more than it paid in the prior 
             Operating Round. Maximum ƒ40 if the 
-            owner doesn't direct a floated company.
+            owner doesn't direct a company.
         cost_text_text: "Cost: ƒ180"
         revenue_text_text: "Revenue: +ƒ20/OR"
 
@@ -819,8 +820,7 @@ train:
           "1":
             note_text:
               text: |
-                (3-player 
-                & 4-player 
+                (4-player 
                 games only)
           "2":
           "3":
@@ -858,7 +858,14 @@ train:
         long_name_text_size: 60
       model:
         index: $[index_of (3)]
-
+        index:
+          "1":
+            note_text:
+              text: |
+                (Diepenbrock en
+                Reigers te Ulft)
+          "2":
+          "3":
     PR2+T:
       _:
         asset_interior_box_fill_p: LIGHT_RED
@@ -867,7 +874,7 @@ train:
         cost_text_text_p: ƒ240
         long_name_text_size: 36
       model:
-        index: $[index_of (4)]
+        index: $[index_of (3)]
 
     PR3+1T:
       _:
@@ -893,12 +900,12 @@ train:
           "1":
             note_text:
               text: |
-                (2-player 
-                & 3-player 
+                (4-player 
                 games only)
           "2":
           "3":
           "4":
+          "5":
 
     2xL2+T:
       _:
