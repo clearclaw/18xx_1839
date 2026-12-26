@@ -263,7 +263,7 @@ status open
 \begin_layout Plain Layout
 The 
 \noun on
-Hollandsche IJzeren Spoorweg-Maatschappij
+Hollandsche IJzeren Spoorwemaatschappij
 \noun default
  was forced to build a round-about loop when Aernout Hendrik van Wickevoort Crommelin's farm refused to allow the railway to cross his property.
  This was then the subject of humorous songs,
@@ -997,7 +997,7 @@ Recommendation
 :
  
 \emph on
-Keep the components for unparred companies in the supply (in the gamebox,
+Keep the components for unparred companies in the supply (in the game box,
  or nearby and readily available),
  only taking the shares and tokens out as a company is parred,
  and returning them to the supply if nationalised and available to be floated again.
@@ -2964,7 +2964,7 @@ Exception:
 \begin_deeper
 \begin_layout Itemize
 One of the remaining Private Companies had a current price of zero or below before the active player's turn (face value minus any discounts already on the Private Company).
- In this case the Private Company must be bought at no cost.
+ In this case the Private Company must be immediately bought at no cost.
 \end_layout
 
 \begin_layout Standard
@@ -4505,7 +4505,65 @@ nolink "false"
 
 \begin_layout Description
 Note:
- Home station reservations are for that hexagon and not for a specific city within that hexagon for the Amsterdam and OO hexes.
+ Home station reservations are for that hexagon and not for a specific city within that hexagon for the Amsterdam (G10) and OO hexes.
+ 
+\end_layout
+
+\begin_layout Description
+Note:
+ The 
+\noun on
+Nederlandsche Centraal Spoorweg-Maatschappij
+\noun default
+ (NCS) public company home station in Amsterdam (G10) is necessarily in the city circle with a track connection to Aalsmeer/Hilversum (H11) unless it has been swapped or moved (see 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "par:Swap-station-markers"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "par:Swap-station-markers"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ & 
+\begin_inset CommandInset ref
+LatexCommand formatted
+reference "par:Kabinet-Rochussen"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+ 
+\begin_inset CommandInset ref
+LatexCommand nameref
+reference "par:Kabinet-Rochussen"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+tuple "list"
+
+\end_inset
+
+).
 \end_layout
 
 \end_deeper
@@ -4847,7 +4905,7 @@ The stock price markers of public companies in the same space of the Stock Marke
 \end_layout
 
 \begin_layout Itemize
-Public Companies that have operated in the current Operating Round cannot not operate again in that Operating Round.
+Public Companies that have operated in the current Operating Round cannot operate again in that Operating Round.
 \end_layout
 
 \end_deeper
@@ -4931,7 +4989,8 @@ If the first time the public company is operating:
 \begin_deeper
 \begin_layout Enumerate
 Place the company's home station markers on its home station locations,
- placing them either in empty city circles or replacing a government station marker on those hexagons and returning the government station marker to the supply,
+ placing them either in empty city circles,
+ or replacing a government station marker on those hexagons and returning the government station marker to the supply,
  at the director's choice (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
@@ -5774,7 +5833,7 @@ nolink "false"
 
 \begin_deeper
 \begin_layout Itemize
-Home station reservations are for that hexagon and not for a specific city within that hexagon for the Amsterdam and OO hexes (see 
+Home station reservations are for that hexagon and not for a specific city within that hexagon for the Amsterdam (G10) and OO hexes (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Starting-or-floating"
@@ -5923,7 +5982,7 @@ nolink "false"
 
 \begin_deeper
 \begin_layout Itemize
-Passing through a city all of whose station-marker spaces are filled with other companies' station markers and/or (
+Passing through a city all of whose station marker spaces are filled with other companies' station markers and/or (
 \emph on
 Major Public Companies only
 \emph default
@@ -6452,7 +6511,7 @@ A public company cannot own more than 3 trains and cannot buy a train if it alre
 \end_layout
 
 \begin_layout Itemize
-A public company without a train must buy a train from the supply in the buy-train(s) step (this step) of its operations see 
+A public company without a train must buy a train from the supply in the buy train(s) step (this step) of its operations see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Emergency-train-buying"
@@ -6735,9 +6794,9 @@ name "subsec:Emergency-train-buying-process"
 \begin_layout Enumerate
 If the public company does not have enough money in its treasury,
  then the company director may,
- but is not required to,
+ but is not necessarily required to,
  sell shares from its treasury to raise the money.
- Normal share-selling rules apply (see 
+ Normal share selling rules apply (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
@@ -6783,7 +6842,7 @@ nolink "false"
 \end_inset
 
 ).
- Normal share-selling rules apply (see 
+ Normal share selling rules apply (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Selling-shares"
@@ -7115,7 +7174,7 @@ nolink "false"
 
 ),
  then that train is considered to have been bought and is discarded from the game.
- This can change the the game phase (see 
+ This can change the game phase (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "subsec:Buy-train(s)"
@@ -7709,8 +7768,12 @@ nolink "false"
  
 \begin_inset CommandInset ref
 LatexCommand nameref
-reference "subsec:Buying-shares"
+reference "subsec:Buying-shares,subsec:Buying-shares"
+plural "false"
+caps "false"
+noprefix "false"
 nolink "false"
+tuple "list"
 
 \end_inset
 
@@ -7741,16 +7804,24 @@ nolink "false"
 Station marker placement (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
-reference "subsec:Buying-shares"
+reference "par:Place-a-station"
+plural "false"
+caps "false"
+noprefix "false"
 nolink "false"
+tuple "list"
 
 \end_inset
 
  
 \begin_inset CommandInset ref
 LatexCommand nameref
-reference "subsec:Buying-shares"
+reference "par:Place-a-station"
+plural "false"
+caps "false"
+noprefix "false"
 nolink "false"
+tuple "list"
 
 \end_inset
 
@@ -8059,7 +8130,11 @@ nolink "false"
 \begin_deeper
 \begin_layout Description
 Exception:
- The revenue value of the Ruhrgebied (J17 & K18) off-board is equal to either the largest revenue value on the route,
+ The revenue value of the 
+\noun on
+Ruhrgebied
+\noun default
+ (J17 & K18) off-board is equal to either the largest revenue value on the route,
  or double the revenue of the differently coloured off-board (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
@@ -8411,7 +8486,7 @@ nolink "false"
 
 \begin_deeper
 \begin_layout Itemize
-Lokaalspoorwegen can par at any of the the darker yellow values on the the Local Stock Market:
+Lokaalspoorwegen can par at any of the darker yellow values on the Local Stock Market:
  ƒ20,
  ƒ31 or ƒ46.
 \end_layout
@@ -8419,8 +8494,7 @@ Lokaalspoorwegen can par at any of the the darker yellow values on the the Local
 \begin_deeper
 \begin_layout Description
 Exception:
- The Lokaalspoorwegen parred when the yellow and brown Private Companies close are always parred at ƒ25,
- and the number of companies with ƒ25 stock prices is not checked (see 
+ The Lokaalspoorwegen parred when the yellow and brown Private Companies close are always parred at ƒ25 (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
 reference "par:Yellow-private-companies"
@@ -8500,7 +8574,7 @@ nolink "false"
 \end_layout
 
 \begin_layout Itemize
-ƒ74 until light brown phase.
+ƒ74 before light brown phase.
 \end_layout
 
 \begin_layout Itemize
@@ -11452,10 +11526,6 @@ Spoorwegmaatschappij
 \begin_inset Text
 
 \begin_layout Plain Layout
-
-\noun on
-Amsterdam
-\noun default
  (G10),
 \begin_inset Newline newline
 \end_inset
@@ -13468,6 +13538,15 @@ nolink "false"
 ).
 \end_layout
 
+\begin_layout Itemize
+The 
+\noun on
+Nederlandsche Centraal Spoorweg-Maatschappij (NCS)
+\noun default
+ public company home station in Amsterdam (G10) is necessarily in the city circle with a track connection to Aalsmeer/Hilversum (H11).
+ 
+\end_layout
+
 \end_deeper
 \begin_layout Itemize
 Must be parred on the Major Stock Market as Major Public Companies (see 
@@ -14269,32 +14348,35 @@ name "subsec:Nationalisation-overview"
 
 \begin_layout Itemize
 Starting in dark green phase,
- if the public company bought the first train of a rank from the supply,
- public companies may nationalise after the public company that bought the train has completed its operations (see 
+ after a public company buys the first train of a rank from the supply and finishes its operations (see 
 \begin_inset CommandInset ref
 LatexCommand formatted
-reference "sec:Game-Phases"
+reference "subsec:Operating-round-actions"
 plural "false"
 caps "false"
 noprefix "false"
 nolink "false"
+tuple "list"
 
 \end_inset
 
- 
+
 \begin_inset CommandInset ref
 LatexCommand nameref
-reference "sec:Game-Phases"
+reference "subsec:Operating-round-actions"
 plural "false"
 caps "false"
 noprefix "false"
 nolink "false"
+tuple "list"
 
 \end_inset
 
-).
+):
+ 
 \end_layout
 
+\begin_deeper
 \begin_layout Itemize
 In operating order (see 
 \begin_inset CommandInset ref
@@ -14389,6 +14471,7 @@ nolink "false"
 ).
 \end_layout
 
+\end_deeper
 \end_deeper
 \begin_layout Itemize
 Players cannot buy the director's certificate of a public company from the IPO if they have nationalised a public company in the immediately preceding set of Operating Rounds (see 
@@ -18151,7 +18234,7 @@ nolink "false"
 
 );
  or a dark brown,
- light red or dark red train can nationalise at the start of light red phase.
+ light red or dark red train can nationalise at the start of dark red phase.
 \end_layout
 
 \begin_layout Itemize
